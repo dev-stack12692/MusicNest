@@ -8,16 +8,16 @@ By downloading, compiling, installing, or using **MusicNest** (the "Software"), 
 
 ## 1. License & Permitted Use
 
-- MusicNest is free to use. The source code is not published. All rights reserved.
-- You may not redistribute, modify, or reverse-engineer the Software.
-- You are granted the right to install and run the Software for personal, non-commercial purposes.
+- MusicNest is free software, distributed under the **GNU General Public License v3.0** (GPL-3.0). You may run, study, share and modify it under the terms of that licence.
+- The complete corresponding source code for each build is available on request from [support@musicnest.me](mailto:support@musicnest.me), valid for three years from that build's release date, for no more than the cost of physically performing the distribution.
+- The MusicNest name, logo and artwork are not covered by the GPL. A modified build may not be presented as an official MusicNest release, and the name and logo may not be used to endorse one.
 
 ---
 
 ## 2. Acceptable Use Policy
 
 By using MusicNest, you agree that you will not:
-- Use the Software for any commercial redistribution, resale, or subscription-gated service without authorization.
+- Sell, bundle or redistribute the Software under the MusicNest name or logo without authorization. The GPL lets you redistribute the code; it does not let you pass a build off as the official MusicNest release.
 - Use the Software to unlawfully circumvent digital rights management (DRM) mechanisms or violate intellectual property rights.
 - Abuse, disrupt, or place an unreasonable load on third-party APIs or infrastructure accessed by the Software.
 - Use the Software in violation of any applicable local, state, national, or international copyright laws.

@@ -9,7 +9,7 @@
 [![Latest Release](https://img.shields.io/github/v/release/dev-stack12692/MusicNest?style=for-the-badge&color=blue&label=Latest%20Release)](https://github.com/dev-stack12692/MusicNest/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/dev-stack12692/MusicNest/total?style=for-the-badge&color=success&label=Downloads)](https://github.com/dev-stack12692/MusicNest/releases)
 [![Platform: Android](https://img.shields.io/badge/Platform-Android%208.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/dev-stack12692/MusicNest/releases/latest)
-![License: All rights reserved](https://img.shields.io/badge/License-All%20Rights%20Reserved-lightgrey?style=for-the-badge)
+![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue?style=for-the-badge)
 
 [**Download**](https://github.com/dev-stack12692/MusicNest/releases/latest) · [**Website**](https://musicnest.me) · [**Report a bug**](https://github.com/dev-stack12692/MusicNest/issues) · [**Support**](mailto:support@musicnest.me)
 
@@ -24,7 +24,7 @@ MusicNest is a free Android music app I built because I got tired of ads between
 It is made for Indian listeners first, so the home feed leans towards Hindi and regional music.
 
 > [!NOTE]
-> MusicNest is free to use, but it is not open source. This repository only hosts the APK releases, the terms and the docs. The source code is not published and all rights are reserved.
+> MusicNest is free software, distributed under the GNU General Public License v3.0 (GPL-3.0). It is a modified version of LastWave, with parts from Vivi Music and Echo Music, all GPL-3.0. This repository hosts the APK releases, the terms and the docs. The complete corresponding source code for each build is available on request from support@musicnest.me, valid for three years from that build's release date, for no more than the cost of physically performing the distribution.
 
 Curious why the app exists at all? Read [My Story](MY_STORY.md), or the short [note from me](screenshots/NOTE.md) in the screenshots folder.
 
@@ -188,22 +188,21 @@ Because of this, song names, artwork and audio belong to their respective owners
 
 The short version: playing music, your local files and your playlists stay on your device. The full policy is in [PRIVACY_POLICES.md](PRIVACY_POLICES.md), written in plain language.
 
-- **No ads, no selling data.** The policy states the app shows no ads and never sells your data.
-- **Analytics you can turn off.** The policy says MusicNest uses Firebase Analytics (app opens, screens, searches, songs played, playback errors), and explains how to turn it off.
-- **Crash reports.** The policy says Firebase Crashlytics sends error reports so crashes can be fixed.
-- **Delete your data.** The policy explains how to delete your account and data, in the app or by email.
+- **No ads, no selling data.** The app shows no ads and never sells your data.
+- **No analytics, no crash reporting.** The 1.4.5 build has no analytics SDK and no crash reporter: nothing about how you use the app is collected or sent.
+- **Nothing to sign up for.** There is no MusicNest account. Signing in to YouTube Music to use your own library is optional, and that session stays on your phone.
+- **Delete your data.** Clearing the app's data in Android settings, or uninstalling it, removes your playlists, history, downloads and settings from the phone.
 
 **Why the app declares each Android permission, as stated in the privacy policy:**
 
 | Permission | Purpose stated in the privacy policy |
 | :--- | :--- |
 | Media / audio storage | Play audio files stored on your device. File lists are not uploaded. |
-| Internet / network state | Streaming, lyrics, sign-in and sync. |
+| Internet / network state | Streaming, lyrics, imports and update checks. |
 | Foreground service | Background playback and notification controls. |
 | Notifications | Playback and update notifications. |
-| Microphone | Only for features that listen to audio, like voice search and song recognition. |
-| Bluetooth | Pick and show audio output devices. |
-| Location (coarse/fine) | Declared for audio device discovery. The app does not send your location. |
+| Microphone | Only for the audio recognition feature, while you are using it. |
+| Install packages | Install a new version when you tap the update. |
 
 ---
 
@@ -213,7 +212,7 @@ The short version: playing music, your local files and your playlists stay on yo
 Yes. Free to download, free to use, no audio ads, no paywall.
 
 **Is it open source?**
-No. This repository hosts the APK releases, the terms and the docs. The source code is not published and all rights are reserved.
+MusicNest is free software under the GNU General Public License v3.0. The source is not published in this repository: the complete corresponding source for a build is available on request from support@musicnest.me, valid for three years from that build's release date, for no more than the cost of physically performing the distribution.
 
 **Which devices does it support?**
 Android 8.0 or newer. There is no iOS or desktop version.
@@ -288,7 +287,11 @@ On mobile, tap the badge. Otherwise pay to UPI ID `Swapnendu26@ybl` (Swapnendu M
 
 ## License
 
-Free to use. Source code not published. All rights reserved. No redistribution, modification or reverse-engineering.
+MusicNest is free software, distributed under the **GNU General Public License v3.0** (GPL-3.0). It is a modified version of [LastWave](https://github.com/Clash-Projects/LastWave-native), with parts from Vivi Music and Echo Music, all GPL-3.0. The copyright notices and the list of modifications travel with the source.
+
+**Source code on request.** The complete corresponding source code for every MusicNest build is available on request. Write to [support@musicnest.me](mailto:support@musicnest.me) and say which version you want. The offer is valid for three years from that version's release date, and the source is provided for no more than the cost of physically performing the distribution: a download link costs nothing, and if you ask for a disc you pay for the medium and the postage.
+
+This repository hosts the APK releases, the terms and the docs. The source is not published here; it is provided on request as described above.
 
 <div align="center">
 <sub>Built by a music lover, for music lovers.</sub>

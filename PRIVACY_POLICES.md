@@ -1,6 +1,6 @@
 # Privacy Policy for MusicNest
 
-**Effective Date:** October 20, 2026
+**Effective Date:** December 23, 2026
 
 MusicNest is free to use. This page says plainly what the app collects. Playing music, your local files and your playlists stay on your device. A few features use online services, listed below.
 
@@ -8,12 +8,11 @@ MusicNest is free to use. This page says plainly what the app collects. Playing 
 
 ## 1. What the app collects
 
-- **Account (optional):** if you sign in with Google or email and password (Firebase Authentication), we get your email, display name and profile picture. You can use the player without signing in.
-- **Cloud Sync (when signed in):** your account ID, email, name, a MusicNest ID, a short taste summary (play count based) and the last sync time are stored in Firebase Firestore. Sync frequency can be changed or set to Manual in Settings.
-- **Usage analytics:** the app uses Firebase Analytics. It records app opens, screens viewed, search terms (first 80 characters), songs you select or play (song ID, title, artist, album), playlist names you create, download events, sign-in events and playback errors. Firebase also adds standard device and app data such as model, OS version and an app instance ID.
+**Nothing is sent to us.** MusicNest 1.4.5 has no analytics, no crash reporting and no account of its own. There is no Firebase Analytics, no Crashlytics and no usage tracking of any kind in the build.
 
-  You can turn analytics off at any time in Settings > Account > Usage Analytics. When it is off, no analytics events are collected or sent.
-- **Crash reports:** Firebase Crashlytics receives error reports so we can fix crashes.
+- **Playlists, likes, history, downloads and settings** stay in the app's storage on your device. They are not uploaded anywhere.
+- **Signing in (optional).** If you connect your YouTube Music account to use your own library, you sign in to Google on a Google page. The session stays on your phone; MusicNest never sees your password.
+- **Spotify import (optional).** If you import a Spotify playlist you paste a link or a session token, and it is used once to read the public track list.
 
 We do not sell your data and we show no ads in the app.
 
@@ -29,11 +28,12 @@ We do not sell your data and we show no ads in the app.
 
 ## 3. Other online services
 
-- **Streaming and metadata:** to play and show songs, the app contacts YouTube / YouTube Music, iTunes and lyrics providers with the song title and artist.
-- **AI features:** if you use recommendation features, song titles and genre tags can be sent to the AI service you set up (for example a Groq key you enter in Settings).
-- **Listen Together:** room codes and the current song ID go through a public relay (ntfy.sh by default) so devices in a room stay in sync.
-- **Discord presence (optional):** if you connect Discord, sign-in goes through our auth server and your Discord profile is read to show what you are playing.
+- **Streaming and metadata:** to play and show songs, the app contacts YouTube / YouTube Music and music metadata services with the song title and artist.
+- **Lyrics:** the title, artist and duration of the song you are playing are sent to the lyrics provider you have selected, to fetch the lyrics for that song.
+- **Listen Together (Jam):** session codes and the current track ID go through a relay server (jam.clashgram.org by default) so the devices in a session stay in sync. The relay sees the session code and which track is playing, not who you are.
+- **Discord presence (optional):** this talks to the Discord app installed on the same phone. It never asks for your Discord password and does not go through a server of ours.
 - **Playlist import:** the link you paste is read to get the public track list.
+- **Updates:** the app asks GitHub for the latest release so it can tell you a new version exists.
 
 Those services have their own privacy policies and see your IP address.
 
@@ -42,18 +42,20 @@ Those services have their own privacy policies and see your IP address.
 ## 4. Android permissions
 
 - `READ_MEDIA_AUDIO` / `READ_EXTERNAL_STORAGE`: play audio files on your device.
-- `INTERNET` / `ACCESS_NETWORK_STATE`: streaming, lyrics, sign-in and sync.
+- `INTERNET` / `ACCESS_NETWORK_STATE`: streaming, lyrics, imports and update checks.
 - `FOREGROUND_SERVICE` and media playback: background playback and notification controls.
 - `POST_NOTIFICATIONS`: playback and update notifications.
-- `RECORD_AUDIO`: only for features that listen to audio, such as voice search and song recognition.
-- `BLUETOOTH_CONNECT` / `BLUETOOTH_SCAN`: pick and show audio output devices.
-- `ACCESS_COARSE_LOCATION` / `ACCESS_FINE_LOCATION`: declared for audio device discovery. The app does not send your location in the events listed above. Firebase may work out an approximate region from your IP address.
+- `RECORD_AUDIO`: only for the audio recognition feature, and only while you are using it.
+- `REQUEST_INSTALL_PACKAGES`: install a new version when you tap the update.
+- `WAKE_LOCK` / `VIBRATE`: keep playback alive and drive haptic feedback.
+
+The app does not ask for your location and does not ask for Bluetooth access.
 
 ---
 
 ## 5. Your choices
 
-You can use the app without an account. You can turn usage analytics off in Settings > Account. To delete your account and cloud-synced data, use Settings > Account > Delete My Data in the app, or email support@musicnest.me from your account email. Sign out in Settings, or clear app data in Android settings to remove local data.
+You can use the app without signing in to anything. There is no analytics switch to hunt for, because there is no analytics. To remove everything the app has stored, clear its data in Android settings or uninstall it; that deletes your playlists, history, downloads and settings from the phone. Questions or a takedown request: support@musicnest.me.
 
 ---
 
