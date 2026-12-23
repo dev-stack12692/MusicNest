@@ -290,7 +290,7 @@ On mobile, tap the badge. Otherwise pay to UPI ID `Swapnendu26@ybl` (Swapnendu M
 
 MusicNest is built by one person, and a few people have helped along the way.
 
-- **Swapnendu Mal** ([@dev-stack12692](https://github.com/dev-stack12692)) - the app, the site and the releases.
+- **Swapnendu** ([@dev-stack12692](https://github.com/dev-stack12692)) - the app, the site and the releases.
 - **Ayush** ([@trazel959-a11y](https://github.com/trazel959-a11y)) - contributor.
 
 ---
