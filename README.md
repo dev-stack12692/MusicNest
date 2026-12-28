@@ -75,6 +75,14 @@ Curious why the app exists at all? Read [My Story](MY_STORY.md), or the short [n
         <b>Synced Lyrics</b><br><br><img src="screenshots/lyrics.jpg" width="220" alt="Synced Lyrics" style="border-radius: 12px;"/>
       </td>
     </tr>
+    <tr>
+      <td align="center" style="padding: 15px; border: none;">
+        <b>Playing Queue</b><br><br><img src="screenshots/playing-queue.jpg" width="220" alt="Playing Queue" style="border-radius: 12px;"/>
+      </td>
+      <td align="center" style="padding: 15px; border: none;">
+        <b>Settings</b><br><br><img src="screenshots/settings.jpg" width="220" alt="Settings" style="border-radius: 12px;"/>
+      </td>
+    </tr>
   </table>
 </div>
 
