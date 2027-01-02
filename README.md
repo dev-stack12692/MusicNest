@@ -24,7 +24,7 @@ MusicNest is a free Android music app I built because I got tired of ads between
 It is made for Indian listeners first, so the home feed leans towards Hindi and regional music.
 
 > [!NOTE]
-> MusicNest is free software, distributed under the GNU General Public License v3.0 (GPL-3.0). It is a modified version of LastWave, with parts from Vivi Music and Echo Music, all GPL-3.0. This repository hosts the APK releases, the terms and the docs. The complete corresponding source code for each build is available on request from support@musicnest.me, valid for three years from that build's release date, for no more than the cost of physically performing the distribution.
+> MusicNest is free software, distributed under the GNU General Public License v3.0 (GPL-3.0). It is a modified version of LastWave, with parts from Vivi Music and Echo Music, all GPL-3.0. This repository hosts the APK releases, the terms and the docs. The source code for 1.4.5 and later is published at https://github.com/dev-stack12692/MusicNest-Android. For builds before 1.4.5, which came from an earlier codebase, the complete corresponding source is available on request from support@musicnest.me, valid for three years from that build's release date.
 
 Curious why the app exists at all? Read [My Story](MY_STORY.md), or the short [note from me](screenshots/NOTE.md) in the screenshots folder.
 
@@ -221,7 +221,7 @@ The short version: playing music, your local files and your playlists stay on yo
 Yes. Free to download, free to use, no audio ads, no paywall.
 
 **Is it open source?**
-MusicNest is free software under the GNU General Public License v3.0. The source is not published in this repository: the complete corresponding source for a build is available on request from support@musicnest.me, valid for three years from that build's release date, for no more than the cost of physically performing the distribution.
+MusicNest is free software under the GNU General Public License v3.0. The source code for 1.4.5 and later is published at https://github.com/dev-stack12692/MusicNest-Android. For builds before 1.4.5, which came from an earlier codebase, the complete corresponding source is available on request from support@musicnest.me, valid for three years from that build's release date.
 
 **Which devices does it support?**
 Android 8.0 or newer. There is no iOS or desktop version.
@@ -307,9 +307,9 @@ MusicNest is built by one person, and a few people have helped along the way.
 
 MusicNest is free software, distributed under the **GNU General Public License v3.0** (GPL-3.0). It is a modified version of [LastWave](https://github.com/Clash-Projects/LastWave-native), with parts from Vivi Music and Echo Music, all GPL-3.0. The copyright notices and the list of modifications travel with the source.
 
-**Source code on request.** The complete corresponding source code for every MusicNest build is available on request. Write to [support@musicnest.me](mailto:support@musicnest.me) and say which version you want. The offer is valid for three years from that version's release date, and the source is provided for no more than the cost of physically performing the distribution: a download link costs nothing, and if you ask for a disc you pay for the medium and the postage.
+**Source code.** The source for 1.4.5 and later is published at [https://github.com/dev-stack12692/MusicNest-Android](https://github.com/dev-stack12692/MusicNest-Android) under GPL-3.0. For builds before 1.4.5, which came from an earlier codebase, the complete corresponding source is available on request: write to [support@musicnest.me](mailto:support@musicnest.me) and say which version you want. That offer is valid for three years from that version's release date, and the source is provided for no more than the cost of physically performing the distribution.
 
-This repository hosts the APK releases, the terms and the docs. The source is not published here; it is provided on request as described above.
+This repository hosts the APK releases, the terms and the docs. The source lives at [https://github.com/dev-stack12692/MusicNest-Android](https://github.com/dev-stack12692/MusicNest-Android).
 
 <div align="center">
 <sub>Built by a music lover, for music lovers.</sub>

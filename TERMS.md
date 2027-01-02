@@ -9,7 +9,7 @@ By downloading, compiling, installing, or using **MusicNest** (the "Software"), 
 ## 1. License & Permitted Use
 
 - MusicNest is free software, distributed under the **GNU General Public License v3.0** (GPL-3.0). You may run, study, share and modify it under the terms of that licence.
-- The complete corresponding source code for each build is available on request from [support@musicnest.me](mailto:support@musicnest.me), valid for three years from that build's release date, for no more than the cost of physically performing the distribution.
+- The source code for 1.4.5 and later is published at [https://github.com/dev-stack12692/MusicNest-Android](https://github.com/dev-stack12692/MusicNest-Android). For builds before 1.4.5, which came from an earlier codebase, the complete corresponding source is available on request from [support@musicnest.me](mailto:support@musicnest.me), valid for three years from that build's release date, for no more than the cost of physically performing the distribution.
 - The MusicNest name, logo and artwork are not covered by the GPL. A modified build may not be presented as an official MusicNest release, and the name and logo may not be used to endorse one.
 
 ---
